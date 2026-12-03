@@ -83,8 +83,8 @@
     },
     {
       "type": "stat",
-      "title": "Instances reporting",
-      "description": "Only instances with a live VMM are reported (stopped instances are omitted).",
+      "title": "Instances",
+      "description": "Every instance until it is deleted, including stopped ones. Templates are not listed.",
       "targets": [
         {
           "refId": "A",
@@ -248,8 +248,8 @@
     },
     {
       "type": "stat",
-      "title": "Other / transitional",
-      "description": "starting / draining / stopping / template. Fully-stopped instances are not reported by this endpoint.",
+      "title": "Stopped / other",
+      "description": "stopped / starting / draining / stopping. Templates are not listed.",
       "targets": [
         {
           "refId": "A",
@@ -406,7 +406,7 @@
     {
       "type": "table",
       "title": "Instance states",
-      "description": "Current state, uptime and RSS per active instance",
+      "description": "Current state, uptime and RSS per instance",
       "targets": [
         {
           "refId": "A",
