@@ -252,16 +252,28 @@ A **Data source** variable selects which Prometheus to query, and an **Instance*
 
 A few behaviours surprise people the first time:
 
-- **The endpoint reports only live instances.**
-  An instance appears only while a live virtual machine backs it, so a fully stopped instance produces no series at all.
-  Don't build a "stopped instances" count on this endpoint, because it would always read zero.
+- **Stopped instances stay in the output.**
+  The endpoint lists an instance until you delete it, and a stopped instance reports `instance_state` 0.
+  Filter on `instance_state` to count instances that are running or stopped.
 
 - **Per-instance identity lives in `instance_uuid`.**
   Prometheus injects its own `instance` label holding the API host it scraped, which is identical for every instance.
   Group and join on `instance_uuid` instead.
 
-- **Panels label each series by UUID.**
-  The Prometheus exposition carries no instance name, so legends show raw UUIDs.
+- **The instance name is in `exported_instance`.**
+  The endpoint sends the name in an `instance` label, and Prometheus renames it because its own `instance` label takes precedence.
+  Don't set `honor_labels: true` to keep the name, because the scrape target then loses its own `instance` label.
+  Query `exported_instance`, or rename it in the scrape job:
+
+  ```yaml
+  metric_relabel_configs:
+    - source_labels: [exported_instance]
+      target_label: instance_name
+    - regex: exported_instance
+      action: labeldrop
+  ```
+
+  The dashboard panels still label each series by UUID.
 
 - **Counters restart from zero.**
   CPU time, the byte and packet counters, and the processed-request counter are reported since the last start of the instance, so a restart resets them.
