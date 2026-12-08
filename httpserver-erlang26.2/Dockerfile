@@ -1,4 +1,4 @@
-FROM erlang:26.2.3.0-slim AS build
+FROM erlang:26.2.5.21-slim AS build
 
 RUN set -xe; \
     apt-get update; \
