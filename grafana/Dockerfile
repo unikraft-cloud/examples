@@ -32,7 +32,7 @@ RUN set -xe; \
     ; \
     xx-verify --static /usr/share/grafana/bin/grafana
 
-FROM grafana/grafana:10.2.2 AS grafana
+FROM grafana/grafana:10.2.9 AS grafana
 
 FROM scratch
 
