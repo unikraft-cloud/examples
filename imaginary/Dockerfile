@@ -1,4 +1,4 @@
-FROM golang:1.21.6-bookworm AS build
+FROM golang:1.21.13-bookworm AS build
 
 ARG IMAGINARY_VERSION=1.2.4
 
