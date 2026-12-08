@@ -2,5 +2,9 @@
   "private": true,
   "dependencies": {
     "openclaw": "2026.12.5"
+  },
+  "overrides": {
+    "npm": "12.2.3",
+    "ws": "8.23.1"
   }
 }

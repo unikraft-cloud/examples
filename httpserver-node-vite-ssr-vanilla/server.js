@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises'
+import path from 'node:path'
 import express from 'express'
 import rateLimit from 'express-rate-limit'
 
@@ -6,10 +7,12 @@ import rateLimit from 'express-rate-limit'
 const isProduction = process.env.NODE_ENV === 'production'
 const port = process.env.PORT || 8080
 const base = process.env.BASE || '/'
+// Find the build output next to this file, not in the working directory.
+const clientDir = path.join(import.meta.dirname, 'dist/client')
 
 // Cached production assets
 const templateHtml = isProduction
-  ? await fs.readFile('./dist/client/index.html', 'utf-8')
+  ? await fs.readFile(path.join(clientDir, 'index.html'), 'utf-8')
   : ''
 
 // Create http server
@@ -56,7 +59,7 @@ if (!isProduction) {
   const compression = (await import('compression')).default
   const sirv = (await import('sirv')).default
   app.use(compression())
-  app.use(base, sirv('./dist/client', { extensions: [] }))
+  app.use(base, sirv(clientDir, { extensions: [] }))
 }
 
 // Serve HTML
