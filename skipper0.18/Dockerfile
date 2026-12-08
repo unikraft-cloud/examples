@@ -1,6 +1,6 @@
 FROM --platform=$BUILDPLATFORM tonistiigi/xx:1.10.0 AS xx
 
-FROM --platform=$BUILDPLATFORM golang:1.21.4-bookworm AS build
+FROM --platform=$BUILDPLATFORM golang:1.21.13-bookworm AS build
 
 COPY --from=xx / /
 

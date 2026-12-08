@@ -1,4 +1,4 @@
-FROM golang:1.24.3-bookworm AS build
+FROM golang:1.24.13-bookworm AS build
 
 RUN set -xe; \
     apt-get update; \
