@@ -1,4 +1,4 @@
-FROM elixir:1.19.2-slim AS build
+FROM elixir:1.19.7-slim AS build
 
 RUN set -xe; \
     apt-get update; \
