@@ -3,6 +3,6 @@
   "type": "module",
   "version": "0.1.0",
   "dependencies": {
-    "ws": "^8.21"
+    "ws": "^8.23"
   }
 }
