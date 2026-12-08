@@ -1,6 +1,6 @@
 Authlib==1.9.1
 PyJWT==2.15.1
-PyYAML==6.0.3
+PyYAML==6.0.4
 Pygments==2.20.0
 SecretStorage==3.5.0
 aiofile==3.9.0
