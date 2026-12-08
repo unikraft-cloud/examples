@@ -1,4 +1,4 @@
-FROM haproxy:2.8.3-alpine3.18 AS build
+FROM haproxy:2.8.5-alpine3.18 AS build
 
 USER root
 
