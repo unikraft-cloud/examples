@@ -1,7 +1,7 @@
 pytest>=8.0
 pyyaml>=6.0
 requests>=2.33.0
-urllib3>=2.6.3
+urllib3>=2.8.0
 psycopg2-binary>=2.9
 pymysql>=1.1
 redis>=5.0
