@@ -5,4 +5,14 @@ edition = "2021"
 publish = false
 
 [dependencies]
-actix-web = "4.11"
+# All default features except cookies, which the example does not use.
+actix-web = { version = "4.11", default-features = false, features = [
+    "macros",
+    "compress-brotli",
+    "compress-gzip",
+    "compress-zstd",
+    "http2",
+    "unicode",
+    "compat",
+    "ws",
+] }
