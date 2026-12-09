@@ -15,3 +15,6 @@ COPY --chmod=755 wrapper.sh /wrapper.sh
 
 COPY --chmod=755 patches/start-configuration /image/scripts/start-configuration
 COPY --chmod=755 patches/start-finalExec /image/scripts/start-finalExec
+
+# Clear the image entrypoint. The Kraftfile cmd sets the full command.
+ENTRYPOINT []
