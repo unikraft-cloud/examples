@@ -1,4 +1,4 @@
-FROM perl:5.42.0-bookworm AS build
+FROM perl:5.42.3-bookworm AS build
 
 RUN set -xe; \
     apt-get update; \
