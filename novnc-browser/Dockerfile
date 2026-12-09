@@ -32,4 +32,5 @@ COPY ./image /
 
 COPY --chmod=755 ./wrapper.sh /opt/novnc/wrapper.sh
 
-ENTRYPOINT [ "/opt/novnc/wrapper.sh" ]
+# Clear the entrypoint. The Kraftfile cmd starts the wrapper.
+ENTRYPOINT []
