@@ -19,7 +19,8 @@
   },
   "pnpm": {
     "overrides": {
-      "h3": "^1.15.9"
+      "h3": "^1.15.9",
+      "readdir-glob>minimatch": "^11.0.8"
     }
   }
 }
