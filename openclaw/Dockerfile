@@ -12,3 +12,6 @@ RUN npm ci --omit=dev --prefix /opt/openclaw \
     && ln -s /opt/openclaw/node_modules/.bin/openclaw /usr/local/bin/openclaw
 
 COPY ./entrypoint.sh /usr/bin/entrypoint.sh
+
+# Clear the image entrypoint. The Kraftfile cmd sets the full command.
+ENTRYPOINT []
