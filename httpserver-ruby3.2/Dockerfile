@@ -1,4 +1,4 @@
-FROM ruby:3.2.2-bookworm AS build
+FROM ruby:3.2.11-bookworm AS build
 
 RUN set -xe; \
     apt-get update; \
