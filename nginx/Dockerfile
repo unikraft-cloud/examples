@@ -1,4 +1,4 @@
-FROM nginx:1.25.3-bookworm AS build
+FROM nginx:1.25.5-bookworm AS build
 
 RUN set -xe; \
     apt-get update; \

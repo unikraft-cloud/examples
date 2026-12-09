@@ -25,7 +25,7 @@ COPY ./shared_lib ./shared_lib
 ENV RUSTFLAGS='--cfg getrandom_backend="wasm_js"'
 RUN trunk build --config ./frontend/Trunk.toml --release
 
-FROM nginx:1.25.3-bookworm AS nginx
+FROM nginx:1.25.5-bookworm AS nginx
 
 RUN set -xe; \
     apt-get update; \
