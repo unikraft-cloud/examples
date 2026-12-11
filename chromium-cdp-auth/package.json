@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "playwright": "1.59.1",
+    "playwright": "1.65.2",
     "playwright-chromium": "1.59.1",
     "http-proxy": "^1.18.1",
     "node-http-proxy-json": "^0.1.9",
