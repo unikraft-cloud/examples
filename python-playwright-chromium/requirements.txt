@@ -1,3 +1,4 @@
+# All packages are pinned. Update the pins together, with pip freeze.
 agent-detector==2.0.0
 annotated-doc==0.0.6
 annotated-types==0.8.0
