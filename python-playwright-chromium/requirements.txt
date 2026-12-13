@@ -29,7 +29,7 @@ pluggy==1.7.0
 pydantic==2.14.3
 pydantic_core==2.50.4
 Pygments==2.21.0
-pytest==9.0.3
+pytest==9.2.0
 pytest-base-url==2.1.0
 pytest-playwright==0.7.2
 python-dotenv==1.2.4
