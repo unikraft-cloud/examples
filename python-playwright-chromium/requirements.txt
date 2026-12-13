@@ -35,7 +35,7 @@ pytest-playwright==0.7.2
 python-dotenv==1.2.4
 python-multipart==0.0.33
 python-slugify==8.0.4
-PyYAML==6.0.3
+PyYAML==6.0.4
 requests==2.34.2
 rich==15.0.0
 rich-toolkit==0.20.6
