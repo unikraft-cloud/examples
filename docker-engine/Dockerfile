@@ -16,6 +16,7 @@ RUN set -xe; \
     apt-get -yqq update; \
     apt-get -yqq install --no-install-recommends \
       containerd.io \
+      docker-buildx-plugin \
       docker-ce \
       docker-ce-cli \
       docker-compose-plugin \

@@ -104,7 +104,7 @@ unikraft instances delete docker-engine-k3x9a
 
 ## How it works
 
-The image is Debian with the Docker Engine, the Docker CLI and the Compose plugin installed.
+The image is Debian with the Docker Engine, the Docker CLI, and the Buildx and Compose plugins installed.
 Three settings make Docker work on the Unikraft Cloud guest kernel:
 
 * `wrapper.sh` mounts the cgroup v2 hierarchy at `/sys/fs/cgroup` if it isn't mounted yet.
