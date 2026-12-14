@@ -1,0 +1,5 @@
+{
+  "allow-direct-routing": true,
+  "ip6tables": false,
+  "ipv6": false
+}
