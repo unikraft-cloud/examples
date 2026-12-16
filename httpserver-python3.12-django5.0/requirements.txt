@@ -1,6 +1,6 @@
 asgiref==3.13.0
 bjoern==3.2.2
-Django==5.2.19
+Django==5.2.20
 MarkupSafe==3.0.4
 sqlparse==0.6.1
 tzdata==2026.6
