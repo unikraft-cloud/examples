@@ -8,7 +8,7 @@ RUN set -xe; \
     npm ci; \
     npm run build
 
-FROM nginx:1.25.3-bookworm AS rootfs
+FROM nginx:1.25.5-bookworm AS rootfs
 
 RUN set -xe; \
     apt-get update; \
