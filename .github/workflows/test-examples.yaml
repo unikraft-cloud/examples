@@ -54,7 +54,7 @@ jobs:
       matrix: ${{ steps.changes.outputs.matrix }}
       arm_matrix: ${{ steps.changes.outputs.arm_matrix }}
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
       with:
         fetch-depth: 0
 
@@ -160,7 +160,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
 
     - name: Check multi-architecture examples
       run: bash scripts/lint-multiarch.sh
@@ -180,10 +180,10 @@ jobs:
     name: pytest (${{ matrix.example }})
 
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
 
     - name: Set up Python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v7
       with:
         python-version: '3.12'
         cache: 'pip'
@@ -251,7 +251,7 @@ jobs:
     name: build-arm64 (${{ matrix.example }})
 
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
 
     - name: Install Unikraft CLI
       uses: unikraft/setup-action@main
